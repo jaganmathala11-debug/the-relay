@@ -1,5 +1,9 @@
 # Stockroom — Online Product Management System
 
+[**Open the live demo**](https://stockroom-jm-products.glassymalt8.chatgpt.site)
+
+The public demo starts with six sample products. Changes stay in your browser and do not affect other visitors.
+
 Stockroom is a React.js application for managing products. It starts with six products and saves each change to `data/products.json` through a local Node.js API.
 
 ## Run locally
@@ -30,7 +34,7 @@ npm run preview
 
 The API test uses a temporary copy of the catalogue. The preview command serves the compiled client and the API. Hosting the contents of `dist` alone will leave the API unavailable.
 
-## Static demo for GitHub Pages
+## Build the static demo
 
 Run `npm run build:pages` to create a self-contained `docs/` site using relative URLs. It can be served from a repository subfolder. Check that `data/products.json` holds only sample data before building, since this file is copied into the site.
 
